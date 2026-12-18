@@ -75,3 +75,13 @@ scikit-learn · matplotlib · joblib · Werkzeug security
 ---
 
 Built by [Krishna Agrawal](https://github.com/krishna-ai-cpp) · B.Tech AI, SRM University–AP
+
+
+## 📸 Preview
+
+_Screenshots and demo GIFs coming soon — as the project grows, visuals will be added here._
+
+<!--
+To add a preview: drop images into docs/preview/ and uncomment:
+![Preview](docs/preview/preview.png)
+-->
