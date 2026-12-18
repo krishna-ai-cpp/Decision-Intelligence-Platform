@@ -76,12 +76,11 @@ scikit-learn · matplotlib · joblib · Werkzeug security
 
 Built by [Krishna Agrawal](https://github.com/krishna-ai-cpp) · B.Tech AI, SRM University–AP
 
+## Preview
 
-## 📸 Preview
+<p>
+  <img src="docs/preview/preview.png" width="49%" alt="Decision Intelligence — Prepare a dataset">
+  <img src="docs/preview/demo.gif" width="49%" alt="Decision Intelligence — Compare model results">
+</p>
 
-_Screenshots and demo GIFs coming soon — as the project grows, visuals will be added here._
-
-<!--
-To add a preview: drop images into docs/preview/ and uncomment:
-![Preview](docs/preview/preview.png)
--->
+<!-- Replace docs/preview/preview.png with a screenshot and docs/preview/demo.gif with a demo GIF. Keep these filenames to update the preview automatically. -->
